@@ -1,0 +1,29 @@
+{
+  "summary": "This paper introduces Zero-shot-CoT (Zero-shot Chain of Thought), a simple and task-agnostic prompting method that elicits step-by-step reasoning from large language models without requiring any hand-crafted few-shot examples. By simply adding the prompt \"Let's think step by step\" before generating answers, LLMs significantly improve their performance across a wide range of complex multi-step reasoning tasks, including arithmetic, symbolic, and logical reasoning benchmarks.",
+  "answers": {
+    "Q1": {
+      "answer": "The paper addresses the issue that large language models struggle with complex multi-step reasoning tasks (system-2 tasks) under standard zero-shot prompting.",
+      "evidence": "In contrast to the excellent performance of LLMs in intuitive and single-step system-1 [Stanovich and West, 2000] tasks with task-specific few-shot or zero-shot prompting [Liu et al., 2021b], even language models at the scale of 100B or more parameters had struggled on system-2 tasks requiring slow and multi-step reasoning [Rae et al., 2021]."
+    },
+    "Q2": {
+      "answer": "The authors propose Zero-shot-CoT, a zero-shot template-based prompting method that adds a simple trigger sentence like \"Let's think step by step\" to extract step-by-step reasoning paths before extracting the final answer.",
+      "evidence": "We propose Zero-shot-CoT, a zero-shot template-based prompting for chain of thought reasoning."
+    },
+    "Q3": {
+      "answer": "They evaluated the method on 12 datasets covering four reasoning categories: arithmetic, commonsense, symbolic, and logical reasoning.",
+      "evidence": "We evaluate our proposal on 12 datasets from four categories of reasoning tasks: arithmetic, commonsense, symbolic, and other logical reasoning tasks."
+    },
+    "Q4": {
+      "answer": "Zero-shot-CoT drastically improved reasoning performance compared to standard zero-shot baselines, increasing accuracy on MultiArith from 17.7% to 78.7% and on GSM8K from 10.4% to 40.7% using InstructGPT (text-davinci-002).",
+      "evidence": "While our Zero-shot-CoT underperforms Few-shot-CoT with carefully-crafted and task-specific step-by-step examples, Zero-shot-CoT achieves enormous score gains compared to the zero-shot baseline, e.g. from 17.7% to 78.7% on MultiArith and from 10.4% to 40.7% on GSM8K with large-scale InstructGPT model (text-davinci-002)."
+    },
+    "Q5": {
+      "answer": "The authors mention the lack of publicly available details regarding the precise training datasets used for the evaluated large language models.",
+      "evidence": "A limitation of the work is the lack of public information on the details of training datasets used for LLMs, e.g. 001 vs 002 for GPT models, original GPT3 vs InstructGPT [Ouyang et al., 2022], and data for PaLM models [Chowdhery et al., 2022]."
+    },
+    "Q6": {
+      "answer": "Not stated in the paper.",
+      "evidence": ""
+    }
+  }
+}

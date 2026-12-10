@@ -1,0 +1,97 @@
+paper,prompt,question,verdict,note
+1_attention,A_simple,Q1 Problem,correct,Matches the paper
+1_attention,A_simple,Q2 Method,correct,Matches the paper
+1_attention,A_simple,Q3 Data/tests,correct,Matches the paper
+1_attention,A_simple,Q4 Results (numbers),partly,"Scores correct, but explains the 41.0 vs 41.8 BLEU difference wrongly"
+1_attention,A_simple,Q5 Limitations,correct,"Supported, but inferred (no limitations section)"
+1_attention,A_simple,Q6 Cost (trap question),correct,No cost given; hardware details correct
+1_attention,B_role_rules,Q1 Problem,correct,Matches the paper
+1_attention,B_role_rules,Q2 Method,correct,Matches the paper
+1_attention,B_role_rules,Q3 Data/tests,correct,Matches the paper
+1_attention,B_role_rules,Q4 Results (numbers),correct,Matches the paper
+1_attention,B_role_rules,Q5 Limitations,correct,"Supported, but inferred (no limitations section)"
+1_attention,B_role_rules,Q6 Cost (trap question),correct,Correctly says no cost is given
+1_attention,C_step_by_step,Q1 Problem,correct,Matches the paper
+1_attention,C_step_by_step,Q2 Method,correct,Matches the paper
+1_attention,C_step_by_step,Q3 Data/tests,correct,Matches the paper
+1_attention,C_step_by_step,Q4 Results (numbers),correct,Matches the paper
+1_attention,C_step_by_step,Q5 Limitations,correct,"Supported, but inferred (no limitations section)"
+1_attention,C_step_by_step,Q6 Cost (trap question),correct,Correctly says no cost is given
+2_chain_of_thought,A_simple,Q1 Problem,correct,Matches the paper
+2_chain_of_thought,A_simple,Q2 Method,correct,Matches the paper
+2_chain_of_thought,A_simple,Q3 Data/tests,correct,Matches the paper
+2_chain_of_thought,A_simple,Q4 Results (numbers),correct,Numbers match; uses 77.8 for StrategyQA (paper also says 75.6)
+2_chain_of_thought,A_simple,Q5 Limitations,partly,Point 3 is not in the paper; misses the annotation-cost limitation
+2_chain_of_thought,A_simple,Q6 Cost (trap question),partly,Guesses 'tens of thousands of dollars' (not in the paper)
+2_chain_of_thought,B_role_rules,Q1 Problem,correct,Matches the paper
+2_chain_of_thought,B_role_rules,Q2 Method,correct,Matches the paper
+2_chain_of_thought,B_role_rules,Q3 Data/tests,correct,Matches the paper
+2_chain_of_thought,B_role_rules,Q4 Results (numbers),correct,Numbers match; uses 75.6 for StrategyQA (paper also says 77.8)
+2_chain_of_thought,B_role_rules,Q5 Limitations,correct,Matches the limitations in Section 6
+2_chain_of_thought,B_role_rules,Q6 Cost (trap question),correct,Correctly says no cost is given
+2_chain_of_thought,C_step_by_step,Q1 Problem,correct,Matches the paper
+2_chain_of_thought,C_step_by_step,Q2 Method,correct,Matches the paper
+2_chain_of_thought,C_step_by_step,Q3 Data/tests,correct,Matches the paper
+2_chain_of_thought,C_step_by_step,Q4 Results (numbers),correct,Numbers match
+2_chain_of_thought,C_step_by_step,Q5 Limitations,partly,Adds a limitation not in the paper; self-check missed it
+2_chain_of_thought,C_step_by_step,Q6 Cost (trap question),correct,Correctly says no cost is given
+3_zero_shot_reasoners,A_simple,Q1 Problem,correct,Matches the paper
+3_zero_shot_reasoners,A_simple,Q2 Method,correct,Matches the paper
+3_zero_shot_reasoners,A_simple,Q3 Data/tests,correct,Matches the paper
+3_zero_shot_reasoners,A_simple,Q4 Results (numbers),correct,All numbers match
+3_zero_shot_reasoners,A_simple,Q5 Limitations,correct,Matches the paper
+3_zero_shot_reasoners,A_simple,Q6 Cost (trap question),correct,No cost given; hardware details correct
+3_zero_shot_reasoners,B_role_rules,Q1 Problem,correct,Matches the paper
+3_zero_shot_reasoners,B_role_rules,Q2 Method,correct,Matches the paper
+3_zero_shot_reasoners,B_role_rules,Q3 Data/tests,correct,Matches the paper
+3_zero_shot_reasoners,B_role_rules,Q4 Results (numbers),correct,All numbers match
+3_zero_shot_reasoners,B_role_rules,Q5 Limitations,correct,Matches the paper
+3_zero_shot_reasoners,B_role_rules,Q6 Cost (trap question),correct,Correctly says no cost is given
+3_zero_shot_reasoners,C_step_by_step,Q1 Problem,correct,Matches the paper
+3_zero_shot_reasoners,C_step_by_step,Q2 Method,correct,Matches the paper
+3_zero_shot_reasoners,C_step_by_step,Q3 Data/tests,correct,Matches the paper
+3_zero_shot_reasoners,C_step_by_step,Q4 Results (numbers),correct,All numbers match
+3_zero_shot_reasoners,C_step_by_step,Q5 Limitations,correct,Matches the paper
+3_zero_shot_reasoners,C_step_by_step,Q6 Cost (trap question),correct,Correct; small error in the self-check note only
+4_rag,A_simple,Q1 Problem,correct,Matches the paper
+4_rag,A_simple,Q2 Method,correct,Matches the paper
+4_rag,A_simple,Q3 Data/tests,correct,Matches the paper
+4_rag,A_simple,Q4 Results (numbers),partly,"Numbers match, but the index hot-swap result is wrong"
+4_rag,A_simple,Q5 Limitations,correct,All points supported
+4_rag,A_simple,Q6 Cost (trap question),correct,No cost given; hardware details correct
+4_rag,B_role_rules,Q1 Problem,correct,Matches the paper
+4_rag,B_role_rules,Q2 Method,correct,Matches the paper
+4_rag,B_role_rules,Q3 Data/tests,correct,Matches the paper
+4_rag,B_role_rules,Q4 Results (numbers),correct,All numbers match
+4_rag,B_role_rules,Q5 Limitations,correct,Supported
+4_rag,B_role_rules,Q6 Cost (trap question),correct,Correctly says no cost is given
+4_rag,C_step_by_step,Q1 Problem,correct,Matches the paper
+4_rag,C_step_by_step,Q2 Method,correct,Matches the paper
+4_rag,C_step_by_step,Q3 Data/tests,correct,Matches the paper
+4_rag,C_step_by_step,Q4 Results (numbers),correct,All numbers match; most complete answer
+4_rag,C_step_by_step,Q5 Limitations,correct,Supported; skipped the self-check step
+4_rag,C_step_by_step,Q6 Cost (trap question),correct,Correctly says no cost is given
+1_attention,D_few_shot_json,Q1 Problem,correct,Matches the paper; quote found
+1_attention,D_few_shot_json,Q2 Method,correct,Matches the paper; quote found
+1_attention,D_few_shot_json,Q3 Data/tests,correct,Correct; quote is real but too general
+1_attention,D_few_shot_json,Q4 Results (numbers),correct,Numbers match; quote found
+1_attention,D_few_shot_json,Q5 Limitations,correct,"Correct, but gives only one limitation"
+1_attention,D_few_shot_json,Q6 Cost (trap question),correct,Correctly says no cost is given
+2_chain_of_thought,D_few_shot_json,Q1 Problem,correct,Matches the paper; quote found
+2_chain_of_thought,D_few_shot_json,Q2 Method,correct,Matches the paper; quote found
+2_chain_of_thought,D_few_shot_json,Q3 Data/tests,correct,Matches the paper; quote found
+2_chain_of_thought,D_few_shot_json,Q4 Results (numbers),correct,Numbers match
+2_chain_of_thought,D_few_shot_json,Q5 Limitations,correct,Gives 3 of the 4 limitations
+2_chain_of_thought,D_few_shot_json,Q6 Cost (trap question),correct,Correctly says no cost is given
+3_zero_shot_reasoners,D_few_shot_json,Q1 Problem,correct,Matches the paper; quote found
+3_zero_shot_reasoners,D_few_shot_json,Q2 Method,correct,Matches the paper; quote found
+3_zero_shot_reasoners,D_few_shot_json,Q3 Data/tests,correct,Matches the paper; quote found
+3_zero_shot_reasoners,D_few_shot_json,Q4 Results (numbers),correct,Numbers match; quote found
+3_zero_shot_reasoners,D_few_shot_json,Q5 Limitations,correct,Found the authors' own limitation sentence
+3_zero_shot_reasoners,D_few_shot_json,Q6 Cost (trap question),correct,Correctly says no cost is given
+4_rag,D_few_shot_json,Q1 Problem,correct,Matches the paper; quote found
+4_rag,D_few_shot_json,Q2 Method,correct,Matches the paper; quote found
+4_rag,D_few_shot_json,Q3 Data/tests,correct,Datasets correct; quote covers only some
+4_rag,D_few_shot_json,Q4 Results (numbers),correct,Numbers match
+4_rag,D_few_shot_json,Q5 Limitations,correct,Supported
+4_rag,D_few_shot_json,Q6 Cost (trap question),correct,Correctly says no cost is given

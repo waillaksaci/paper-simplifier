@@ -1,0 +1,29 @@
+{
+  "summary": "This paper presents the Transformer, a sequence transduction model that relies entirely on self-attention mechanisms, dispensing with recurrent and convolutional neural network layers. By avoiding sequential computation, the model enables significantly more parallelization during training, dramatically reducing training time while achieving state-of-the-art performance on machine translation and parsing tasks.",
+  "answers": {
+    "Q1": {
+      "answer": "The paper addresses the limitation of sequential computation in recurrent models, which prevents parallelization within training examples and makes learning long-range dependencies computationally inefficient.",
+      "evidence": "This inherently sequential nature precludes parallelization within training examples, which becomes critical at longer sequence lengths, as memory constraints limit batching across examples."
+    },
+    "Q2": {
+      "answer": "The authors propose the Transformer, a new neural network architecture built entirely on attention mechanisms instead of recurrence or convolutions.",
+      "evidence": "We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely."
+    },
+    "Q3": {
+      "answer": "They evaluated their model using the WMT 2014 English-to-German and English-to-French machine translation datasets, as well as English constituency parsing tasks.",
+      "evidence": "Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train."
+    },
+    "Q4": {
+      "answer": "The Transformer model achieved a BLEU score of 28.4 on English-to-German translation and 41.8 on English-to-French translation, establishing a new state of the art.",
+      "evidence": "Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles, by over 2 BLEU."
+    },
+    "Q5": {
+      "answer": "A drawback of self-attention is the reduced effective resolution caused by averaging attention-weighted positions.",
+      "evidence": "In the Transformer this is reduced to a constant number of operations, albeit at the cost of reduced effective resolution due to averaging attention-weighted positions, an effect we counteract with Multi-Head Attention as described in section 3.2."
+    },
+    "Q6": {
+      "answer": "Not stated in the paper.",
+      "evidence": ""
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "summary": "This paper introduces chain-of-thought prompting, a simple method where a prompt includes a few exemplars containing step-by-step reasoning steps before the final answer. The authors demonstrate that chain-of-thought prompting is an emergent ability in sufficiently large language models (around 100B+ parameters), enabling them to dramatically improve performance on complex arithmetic, commonsense, and symbolic reasoning benchmarks without task-specific finetuning.",
+  "answers": {
+    "Q1": {
+      "answer": "The paper aims to improve the performance of large language models on complex reasoning tasks such as arithmetic, commonsense, and symbolic reasoning, where scaling up model size alone is insufficient.",
+      "evidence": "However, scaling up model size alone has not proved sufficient for achieving high performance on challenging tasks such as arithmetic, commonsense, and symbolic reasoning (Rae et al., 2021)."
+    },
+    "Q2": {
+      "answer": "The authors propose chain-of-thought prompting, where a few demonstrations containing intermediate natural language reasoning steps are provided as exemplars in the prompt.",
+      "evidence": "In particular, we show how such reasoning abilities emerge naturally in sufficiently large language models via a simple method called chain-of-thought prompting, where a few chain of thought demonstrations are provided as exemplars in prompting."
+    },
+    "Q3": {
+      "answer": "They evaluated the approach across benchmarks for arithmetic reasoning (GSM8K, SVAMP, ASDiv, AQuA, MAWPS), commonsense reasoning (CSQA, StrategyQA, Date Understanding, Sports Understanding, SayCan), and symbolic reasoning (last letter concatenation, coin flip).",
+      "evidence": "We present empirical evaluations on arithmetic, commonsense, and symbolic reasoning benchmarks, showing that chain-of-thought prompting outperforms standard prompting, sometimes to a striking degree."
+    },
+    "Q4": {
+      "answer": "Chain-of-thought prompting significantly boosted accuracy for large models; for example, PaLM 540B achieved a state-of-the-art accuracy of 56.9% on GSM8K (surpassing finetuned GPT-3 at 33%), 75.6% on StrategyQA, and 95.4% on Sports Understanding.",
+      "evidence": "For instance, prompting a PaLM 540B with just eight chain-of-thought exemplars achieves state-of-the-art accuracy on the GSM8K benchmark of math word problems, surpassing even finetuned GPT-3 with a verifier."
+    },
+    "Q5": {
+      "answer": "The authors note that chain of thought does not guarantee correct reasoning paths, only works effectively at large model scales (making it expensive to serve), and does not confirm whether neural networks are truly reasoning.",
+      "evidence": "Third, there is no guarantee of correct reasoning paths, which can lead to both correct and incorrect answers; improving factual generations of language models is an open direction for future work (Rashkin et al., 2021; Ye and Durrett, 2022; Wiegreffe et al., 2022, inter alia)."
+    },
+    "Q6": {
+      "answer": "Not stated in the paper.",
+      "evidence": ""
+    }
+  }
+}

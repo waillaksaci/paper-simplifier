@@ -1,0 +1,29 @@
+{
+  "summary": "This paper introduces Retrieval-Augmented Generation (RAG), a general-purpose fine-tuning method that combines a pre-trained parametric memory (a seq2seq model, BART) with a non-parametric memory (a dense vector index of Wikipedia accessed using Dense Passage Retriever). RAG allows language generation models to retrieve relevant documents to improve accuracy, factual correctness, and diversity across knowledge-intensive NLP tasks such as open-domain question answering, abstractive question answering, question generation, and fact verification.",
+  "answers": {
+    "Q1": {
+      "answer": "Pre-trained language models have limited ability to access and precisely manipulate knowledge, causing their performance on knowledge-intensive tasks to lag behind task-specific architectures.",
+      "evidence": "However, their ability to access and precisely manipulate knowledge is still limited, and hence on knowledge-intensive tasks, their performance lags behind task-specific architectures."
+    },
+    "Q2": {
+      "answer": "The authors propose retrieval-augmented generation (RAG), which combines a pre-trained parametric memory model with a non-parametric dense vector index memory of Wikipedia using a pre-trained neural retriever.",
+      "evidence": "We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) — models which combine pre-trained parametric and non-parametric memory for language generation."
+    },
+    "Q3": {
+      "answer": "They evaluated the models on four open-domain question answering datasets (Natural Questions, TriviaQA, WebQuestions, and CuratedTrec), MSMARCO NLG v2.1, Jeopardy question generation, and FEVER fact verification.",
+      "evidence": "We consider four popular open-domain QA datasets: Natural Questions (NQ) [29], TriviaQA (TQA) [24]. WebQuestions (WQ) [3] and CuratedTrec (CT) [2]."
+    },
+    "Q4": {
+      "answer": "RAG-Sequence outperforms BART on Open MS-MARCO NLG by 2.6 Bleu points and 2.6 Rouge-L points, and achieves an accuracy within 4.3% of state-of-the-art pipeline models on FEVER 3-way classification.",
+      "evidence": "As shown in Table 2, RAG-Sequence outperforms BART on Open MS-MARCO NLG by 2.6 Bleu points and 2.6 Rouge-L points."
+    },
+    "Q5": {
+      "answer": "The authors observed that for some tasks like story generation, the retrieval component would collapse and retrieve the same documents regardless of the input.",
+      "evidence": "In preliminary experiments, we observed that for some tasks such as story generation [11], the retrieval component would “collapse” and learn to retrieve the same documents regardless of the input."
+    },
+    "Q6": {
+      "answer": "Not stated in the paper.",
+      "evidence": ""
+    }
+  }
+}
